@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parcial UNO - Alvarez Jonathan</title>
+
+    <!-- Fuente y estilos -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+
+    <style>
+        /* Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html, body {
+            height: 100%;
+            font-family: 'Montserrat', sans-serif;
+            background: #f2f2f2;
+            color: #333;
+            scroll-behavior: smooth;
+        }
+
+        header {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            justify-content: center;
+            height: 100vh;
+            padding: 4rem;
+            background: linear-gradient(135deg, #007cf0, #00dfd8);
+            color: white;
+            text-align: left;
+        }
+        header {
+    display: flex;
+    flex-direction: row; /* Cambiado de column a row */
+    align-items: center;
+    justify-content: space-between;
+    padding: 4rem;
+    background: linear-gradient(135deg, #007cf0, #00dfd8);
+    color: white;
+    text-align: left;
+    flex-wrap: wrap; /* Para responsive */
+}
+
+header .content {
+    flex: 1 1 50%;
+    padding-right: 2rem;
+}
+
+header .image {
+    flex: 1 1 40%;
+}
+
+header .image img {
+    width: 100%;
+    height: auto;
+    border-radius: 20px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.2);
+    animation: fadeIn 2s ease;
+}
+
+
+        header h1 {
+            font-size: 3rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            animation: slideIn 1.5s ease-out;
+        }
+
+        header p {
+            font-size: 1.1rem;
+            max-width: 700px;
+            line-height: 1.6;
+            animation: fadeIn 2s ease-in;
+        }
+
+        header ul {
+            margin-top: 2rem;
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        header ul li a {
+            display: inline-block;
+            background-color: #ffffff;
+            color: #007cf0;
+            text-decoration: none;
+            padding: 0.75rem 1.5rem;
+            border-radius: 40px;
+            font-weight: bold;
+            transition: all 0.3s ease;
+        }
+
+        header ul li a:hover {
+            background-color: #00dfd8;
+            color: #000;
+            transform: scale(1.05);
+            box-shadow: 0 4px 20px rgba(0, 223, 216, 0.3);
+        }
+
+        header .image {
+            margin-top: 2rem;
+        }
+
+        header .image img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 20px;
+            box-shadow: 0 5px 25px rgba(0, 0, 0, 0.2);
+            animation: fadeIn 2s ease;
+        }
+
+        footer {
+            background: #222;
+            color: #aaa;
+            text-align: center;
+            padding: 2rem 1rem;
+        }
+
+        footer .icons {
+            margin-bottom: 1rem;
+        }
+
+        footer .icons a {
+            color: #00dfd8;
+            margin: 0 0.5rem;
+            text-decoration: none;
+            font-size: 1.5rem;
+            transition: color 0.3s ease;
+        }
+
+        footer .icons a:hover {
+            color: #ffffff;
+        }
+
+        /* Animaciones */
+        @keyframes slideIn {
+            from {
+                transform: translateX(-50%);
+                opacity: 0;
+            }
+            to {
+                transform: translateX(0);
+                opacity: 1;
+            }
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+            to {
+                opacity: 1;
+            }
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            header {
+                padding: 2rem;
+            }
+
+            header h1 {
+                font-size: 2.2rem;
+            }
+
+            header ul li a {
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>SUR OCCIDENTE COLOMBIANO</h1>
+        <p>
+            El Sur Occidente colombiano integra los departamentos de <strong>Valle del Cauca, Cauca y Nariño</strong>.
+            Esta región se ha caracterizado por la conjugación del accionar de diferentes actores armados que se disputan
+            los territorios por intereses geoestratégicos, el Puerto de Buenaventura, la salida al Pacífico y hacia Ecuador,
+            así como riquezas naturales, minerales y megaproyectos en territorios afrocolombianos.
+        </p>
+
+        <ul>
+            <li><a href="CAUCA/cauca.html">Departamento del Cauca</a></li>
+            <li><a href="VALLE/valle.html">Departamento del Valle</a></li>
+            <li><a href="NARINO/nariño.html">Departamento de Nariño</a></li>
+        </ul>
+
+        <div class="image">
+            <img src="img/SUROCCIDENTE.jpg" alt="Sur Occidente Colombiano">
+        </div>
+    </header>
+
+    <footer>
+        <div class="icons">
+            <a href="#" title="Twitter">🐦</a>
+            <a href="#" title="Facebook">📘</a>
+            <a href="#" title="Instagram">📸</a>
+            <a href="#" title="LinkedIn">💼</a>
+            <a href="#" title="Email">✉️</a>
+        </div>
+        <p>&copy; 2025 | Diseño por <strong>Jonathan Alvarez</strong></p>
+    </footer>
+
+</body>
+</html>
